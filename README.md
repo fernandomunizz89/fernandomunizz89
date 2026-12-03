@@ -8,7 +8,7 @@
   </picture>
 </a>
 
-[![Location](https://img.shields.io/badge/Braga%2C%20Portugal-0078D4?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Braga)
+[![Location](https://img.shields.io/badge/Porto%2C%20Portugal-0078D4?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Porto)
 [![Remote](https://img.shields.io/badge/Remote%20%E2%80%A2%20CET-2CA5E0?style=for-the-badge&logo=googleearth&logoColor=white)](#)
 [![Freelancing](https://img.shields.io/badge/Freelancing%20%26%20building-2EA043?style=for-the-badge&logo=githubactions&logoColor=white)](#contact)
 
